@@ -1,0 +1,191 @@
+﻿Product Requirements Document (PRD)
+Project Name: Ice Cream Styler
+Version: 1.0
+Prepared For: Frontend Web Application
+API Integration: Open Food Facts API
+________________
+
+
+1. Overview
+The Ice Cream Styler is a simple, interactive landing page designed to allow users to visually build an ice cream cone by adding scoops of different flavors. The application is built using HTML, CSS, and JavaScript and integrates the Open Food Facts API to retrieve real-world product metadata for each ice cream flavor.
+The primary goal of the project is to demonstrate basic frontend development skills, event handling, state tracking, visual updates, and API integration in a clean, engaging UI.
+________________
+
+
+2. Features
+2.1 Core Functionality
+* Display a centered sugar cone on the page.
+
+* Provide three flavor buttons:
+
+   * Chocolate Chip
+
+   * Cookies n Cream
+
+   * Strawberry
+
+      * Each button click:
+
+         * Adds one scoop of the selected flavor to the cone
+
+         * Visually stacks scoops above the cone
+
+         * Increments a click counter for that flavor
+
+            * Unlimited scoops per flavor.
+
+2.2 State Tracking
+               * Track the number of times each flavor button has been clicked.
+
+               * If a button has been clicked more than 0 times, the system must:
+
+                  * Append an additional scoop of that flavor.
+
+                     * State is maintained in JavaScript during the session.
+
+2.3 API Integration
+                        * Use the Open Food Facts API to:
+
+                           * Fetch product data related to each ice cream flavor
+
+                           * Optionally display metadata such as:
+
+                              * Brand name
+
+                              * Ingredients
+
+                              * Allergens
+
+                              * Nutrition grade
+
+                                 * API data enhances realism but does not block core functionality.
+
+________________
+
+
+3. Technical Requirements
+3.1 Frontend Technologies
+                                    * HTML5 for structure
+
+                                    * CSS3 for layout and styling
+
+                                    * Vanilla JavaScript (ES6) for interactivity and state management
+
+3.2 API Requirements
+                                       * API: Open Food Facts API
+
+                                       * Endpoint Usage Examples:
+
+                                          * Product search by category or keyword (e.g., “chocolate ice cream”)
+
+                                             * Data Handling:
+
+                                                * Fetch data asynchronously using fetch()
+
+                                                * Graceful fallback if API data is unavailable
+
+                                                * Cache responses per flavor to reduce repeated calls
+
+3.3 Performance & Compatibility
+                                                   * Must load in modern browsers (Chrome, Firefox, Edge, Safari)
+
+                                                   * No external frameworks required
+
+                                                   * Responsive layout for desktop and mobile
+
+________________
+
+
+4. User Stories
+Primary User Stories
+                                                      1. As a user, I want to see a visually centered ice cream cone so that I understand where my scoops will appear.
+
+                                                      2. As a user, I want to click a flavor button and immediately see a scoop added so that my action feels responsive.
+
+                                                      3. As a user, I want to add the same flavor multiple times so that I can customize my cone.
+
+                                                      4. As a user, I want each click to stack a new scoop so that I can visually track how many scoops I’ve added.
+
+Secondary User Stories
+                                                         5. As a user, I want to see real product information so that the ice cream flavors feel realistic.
+
+                                                         6. As a user, I want the interface to be simple and colorful so that it feels playful and intuitive.
+
+________________
+
+
+5. Design Specifications
+5.1 Layout
+                                                            * Full-screen, vertically and horizontally centered layout
+
+                                                            * Single-column structure:
+
+                                                               1. Large title button
+
+                                                               2. Ice cream cone with scoops
+
+                                                               3. Flavor selection buttons
+
+5.2 Color & Style
+                                                                  * Background: Pink
+
+                                                                  * Primary Button:
+
+                                                                     * Text: “ICE CREAM STYLER”
+
+                                                                     * Large, high-contrast, easy-to-read
+
+                                                                        * Cone:
+
+                                                                           * Medium-sized sugar cone
+
+                                                                           * Centered beneath the title
+
+                                                                              * Scoops:
+
+                                                                                 * Rounded shapes
+
+                                                                                 * Distinct color/style per flavor:
+
+                                                                                    * Chocolate Chip: Brown with chip accents
+
+                                                                                    * Cookies n Cream: White with dark speckles
+
+                                                                                    * Strawberry: Pink
+
+5.3 Buttons
+                                                                                       * Medium-sized flavor buttons
+
+                                                                                       * Placed directly below the cone
+
+                                                                                       * Clear labels for each flavor
+
+                                                                                       * Visual feedback on hover/click
+
+________________
+
+
+6. Success Criteria
+                                                                                          * Users can add unlimited scoops of any flavor.
+
+                                                                                          * Button clicks correctly increment internal counters.
+
+                                                                                          * Scoops visually stack without layout issues.
+
+                                                                                          * API data loads successfully or fails gracefully.
+
+                                                                                          * UI matches design specifications and is easy to use.
+
+________________
+
+
+7. Future Enhancements (Optional)
+                                                                                             * Scoop removal or undo feature
+
+                                                                                             * Animation when scoops are added
+
+                                                                                             * Display nutrition info per scoop
+
+                                                                                             * Save cone configuration
+
+                                                                                             * Accessibility enhancements (ARIA labels, keyboard navigation)
